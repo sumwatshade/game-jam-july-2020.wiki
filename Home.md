@@ -12,6 +12,12 @@ Music promoted by Audio Library https://youtu.be/2SzHYf7qia8
 Other Music Options
 
 https://www.youtube.com/watch?v=XFh4xCY2BGU&list=PLzCxunOM5WFKIFKApBxd7Qbl2MVhM7t0O&index=9
+Jazz Club by Kriss http://freemusicarchive.org/music/Kriss
+Creative Commons — Attribution-NoDerivs 3.0 Unported — CC BY-ND 3.0
+Free Download / Stream: https://bit.ly/jazz-club-kriss
+Music promoted by Audio Library https://youtu.be/XFh4xCY2BGU 
+
+more
 
 https://www.youtube.com/watch?v=o8qPk27qKFc&list=PLzCxunOM5WFKIFKApBxd7Qbl2MVhM7t0O&index=20
 
