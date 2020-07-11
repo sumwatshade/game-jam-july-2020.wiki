@@ -1,6 +1,8 @@
 Welcome to the game-jam-july-2020 wiki!
 
 Music author Credit:
+https://www.youtube.com/watch?v=2SzHYf7qia8&list=PLzCxunOM5WFKIFKApBxd7Qbl2MVhM7t0O&index=4
+
 Lovely Swindler by Amarià https://soundcloud.com/amariamusique
 Creative Commons — Attribution 3.0 Unported — CC BY 3.0
 Free Download / Stream: https://bit.ly/lovely-swindler
